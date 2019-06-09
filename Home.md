@@ -12,8 +12,8 @@ Este proyecto ha sido desarrollado por **Marcos Rullan** y **Haritz Laboa**, en 
 Dada la enorme cantidad de datos que contiene el dataset extraido se ha limitado el estudio para las localidades de Bizkaia y Gipuzkoa. Para realizar un analisis de dataset mas legible se ha decidido dividir el estudio en cinco notebooks:
 
 
-+ [Notebook 0: descripcion del dataset]()
-+ [Notebook 1: Integracion de los datos]()
-+ [Notebook 2: Limpieza de los datos]()
-+ [Notebook 3: Estudio de las variables para su seleccion]()
-+ [Notebook 4: Modelos de machine learning]()
++ [Notebook 0: descripcion del dataset](https://github.com/trueuoc/houses-data-analysis/blob/master/0_descripcion_dataset.ipynb)
++ [Notebook 1: Integracion de los datos](https://github.com/trueuoc/houses-data-analysis/blob/master/1_integracion_datos.ipynb)
++ [Notebook 2: Limpieza de los datos](https://github.com/trueuoc/houses-data-analysis/blob/master/2_limpieza_datos.ipynb)
++ [Notebook 3: Estudio de las variables para su seleccion](https://github.com/trueuoc/houses-data-analysis/blob/master/3_eda.ipynb)
++ [Notebook 4: Modelos de machine learning](https://github.com/trueuoc/houses-data-analysis/blob/master/4_model.ipynb)
