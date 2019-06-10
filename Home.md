@@ -8,7 +8,7 @@
 
 Este proyecto ha sido desarrollado por **Marcos Rullan** y **Haritz Laboa**, en el marco de la asignatura Ciclo y vida de los Datos del máster de Ciencia de Datos de la UOC. En el se ha elaborado la parte de integración, limpieza y análisis de los datos obtenidos por el proyecto [spa_housing_crawler](https://github.com/trueuoc/spa_housing_crawler)
 
-Para la elaboración del proyecto Haritz creo un [Pipeline](https://github.com/trueuoc/houses-data-analysis/blob/master/pipeline%20HOUSES.txt) que contienen el orden de los pasos a seguir para mantener un orden durante todo el proceso.
+Para la elaboración del proyecto se creo [Pipeline](https://github.com/trueuoc/houses-data-analysis/blob/master/pipeline%20HOUSES.txt) que contienen el orden de los pasos a seguir para mantener un orden durante todo el proceso.
 
 Como se puede leer en el pipeline solo se han usado datos de Bizkaia y Gipuzkoa. Esto es debido al volumen de datos que había generado el script y que para ser procesados se necesitaba más máquina de la que podemos tener como usuarios. No obstante, los datos a modificar en el resto de los dataset no sería muy grandes y el proceso podría ser perfectamente extrapolable.
 
