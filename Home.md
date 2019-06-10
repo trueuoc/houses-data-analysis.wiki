@@ -17,4 +17,4 @@ Para realizar un analisis de dataset mas legible se ha decidido dividir el estud
 + [Notebook 1: Integracion de los datos](http://htmlpreview.github.io/?https://github.com/trueuoc/houses-data-analysis/blob/master/html_files/1_integracion_datos.html)
 + [Notebook 2: Limpieza de los datos](http://htmlpreview.github.io/?https://github.com/trueuoc/houses-data-analysis/blob/master/html_files/2_limpieza_datos.html)
 + [Notebook 3: Estudio de las variables para su seleccion](http://htmlpreview.github.io/?https://github.com/trueuoc/houses-data-analysis/blob/master/html_files/3_eda.html)
-+ [Notebook 4: Modelos de machine learning](https://github.com/trueuoc/houses-data-analysis/blob/master/html_files/4_model.html)
++ [Notebook 4: Modelos de machine learning](http://htmlpreview.github.io/?https://github.com/trueuoc/houses-data-analysis/blob/master/html_files/4_model.html)
