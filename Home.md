@@ -13,7 +13,7 @@ Dada la enorme cantidad de datos que contiene el dataset extraido se ha limitado
 Para realizar un analisis de dataset mas legible se ha decidido dividir el estudio en cinco notebooks:
 
 
-+ [Notebook 0: descripcion del dataset](https://github.com/trueuoc/houses-data-analysis/blob/master/0_descripcion_dataset.ipynb)
++ [Notebook 0: descripcion del dataset](http://htmlpreview.github.io/?https://github.com/trueuoc/houses-data-analysis/blob/master/html_files/0_descripcion_dataset.html)
 + [Notebook 1: Integracion de los datos](https://github.com/trueuoc/houses-data-analysis/blob/master/1_integracion_datos.ipynb)
 + [Notebook 2: Limpieza de los datos](https://github.com/trueuoc/houses-data-analysis/blob/master/2_limpieza_datos.ipynb)
 + [Notebook 3: Estudio de las variables para su seleccion](https://github.com/trueuoc/houses-data-analysis/blob/master/3_eda.ipynb)
