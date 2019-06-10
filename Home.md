@@ -10,6 +10,7 @@ Este proyecto ha sido desarrollado por **Marcos Rullan** y **Haritz Laboa**, en 
 
 
 Dada la enorme cantidad de datos que contiene el dataset extraído se ha limitado el estudio para las localidades de Bizkaia y Gipuzkoa. 
+
 Para realizar un análisis de dataset más legible se ha decidido dividir el estudio en cinco notebooks:
 
 
